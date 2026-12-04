@@ -2,7 +2,47 @@
   "boletin": {
     "titulo": "Radar de Operaciones Unitarias",
     "institucion": "UNNOBA",
-    "fecha_actualizacion": "",
-    "novedades": []
+    "fecha_actualizacion": "2026-12-04",
+    "novedades": [
+      {
+        "id": "RADAR-2026-001",
+        "titulo": "Procesamiento por altas presiones frente a esterilización UHT: impacto sobre el aroma del jugo de ananá",
+        "resumen": "Investigación experimental que compara el procesamiento por altas presiones (HPP) y la esterilización a temperatura ultraalta (UHT) en tres variedades de ananá. Evalúa cómo cada tratamiento modifica los compuestos aromáticos y la calidad sensorial del jugo.",
+        "operacion_unitaria": "Conservación de alimentos mediante altas presiones hidrostáticas y tratamiento térmico UHT",
+        "aplicacion_alimentaria": "Procesamiento y conservación industrial de jugos de frutas. Permite estudiar alternativas de conservación y sus efectos sobre los compuestos volátiles responsables del aroma.",
+        "estado": "Investigación",
+        "fuente": "Foods, MDPI. Effects of High-Pressure Processing and Ultra-High-Temperature Sterilization on the Aroma of Three Pineapple Juice Varieties",
+        "fecha_publicacion": "2026-12-03",
+        "fecha_incorporacion": "2026-12-04",
+        "url_fuente": "https://doi.org/10.3390/foods15234368",
+        "imagen_url": ""
+      },
+      {
+        "id": "RADAR-2026-002",
+        "titulo": "Descontaminación microbiológica de alimentos sólidos mediante hielo seco",
+        "resumen": "Investigación sobre un proceso novedoso de descontaminación no térmica mediante proyección de hielo seco. El estudio analiza su aplicación en garbanzos como alternativa a tratamientos convencionales que requieren calor, agua o productos químicos.",
+        "operacion_unitaria": "Conservación no térmica, transferencia de calor y descontaminación superficial mediante hielo seco",
+        "aplicacion_alimentaria": "Descontaminación microbiológica de garbanzos y evaluación de tratamientos alternativos para alimentos sólidos. Interesa especialmente para procesos donde se busca minimizar el uso de agua y tratamientos térmicos.",
+        "estado": "Investigación",
+        "fuente": "Foods, MDPI. A Novel Dry Ice-Based Process for Microbial Decontamination of Solid Foods",
+        "fecha_publicacion": "2026-12-03",
+        "fecha_incorporacion": "2026-12-04",
+        "url_fuente": "https://doi.org/10.3390/foods15234365",
+        "imagen_url": ""
+      },
+      {
+        "id": "RADAR-2026-003",
+        "titulo": "Recuperación de hasta el 90 % de soda cáustica mediante filtración por membranas en una industria láctea",
+        "resumen": "Tetra Pak documenta la aplicación industrial de filtración por membranas en Dairygold, Irlanda. El sistema permite recuperar hasta el 90 % de la soda cáustica utilizada en limpieza CIP, favoreciendo su reutilización y reduciendo residuos químicos.",
+        "operacion_unitaria": "Filtración por membranas, separación y recuperación de soluciones de limpieza",
+        "aplicacion_alimentaria": "Optimización de sistemas de limpieza en sitio (CIP) en instalaciones industriales que elaboran queso, leche en polvo y suero en polvo. La tecnología permite recuperar soluciones químicas para reutilizarlas en los procesos de limpieza.",
+        "estado": "Implementado",
+        "fuente": "Tetra Pak. Optimice su proceso de limpieza con la filtración por membrana",
+        "fecha_publicacion": "",
+        "fecha_incorporacion": "2026-12-04",
+        "url_fuente": "https://www.tetrapak.com/es-cac/insights/cases-articles/optimised-cleaning-process-with-membrane-filtration",
+        "imagen_url": ""
+      }
+    ]
   }
 }
